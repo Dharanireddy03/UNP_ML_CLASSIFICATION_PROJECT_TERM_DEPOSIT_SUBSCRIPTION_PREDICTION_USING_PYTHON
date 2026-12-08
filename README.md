@@ -47,7 +47,6 @@ Key Learnings
 This project provided practical experience in data preprocessing, feature engineering, exploratory data analysis, handling imbalanced datasets, classification modelling, and model evaluation. It also demonstrated the importance of evaluating classification models using multiple performance metrics rather than accuracy alone.
 
 GOOGLE COLAB LINK :
-https://drive.google.com/file/d/1qbpB-QVC8jex77E65Y1FqHYfklcFQdXE/view?usp=drivesdk
-
+https://colab.research.google.com/drive/13huaTRarj-NHlQYP1hjKfHsstAzmB_TE?usp=sharing
 PRESENTATION LINK : 
 https://docs.google.com/presentation/d/1OQMHnlkYR_k0zazUOqoTy2XYv2W56a6N/edit?usp=drivesdk&ouid=104520695117016960736&rtpof=true&sd=true
